@@ -1,4 +1,4 @@
-# Assert
+# noqeri-test
 
 Canonical Noqeri ecosystem package for **Testing**.
 
